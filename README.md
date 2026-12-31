@@ -1,45 +1,37 @@
 
 # K.K. Jnanada Institution Alumni Association Website
 
-A web platform developed for the K.K. Jnanada Institution Alumni Association to establish a digital presence and provide an online space for its alumni community.
+A full-stack web application developed for the K.K. Jnanada Institution Alumni Association to establish a digital presence and create an accessible platform for its alumni community.
 
-## 🌐 Live Website
+🌐 **Live Website:** https://kkjiaa-alumni-website.vercel.app/
 
-[Visit the Website](https://kkjiaa-alumni-website.vercel.app/)
+## About the Project
 
-## 📌 About the Project
+The project aims to provide the alumni association with a dedicated online platform where information and community-related resources can be organised and accessed through a user-friendly interface.
 
-This project focuses on creating a dedicated digital platform for an institution's alumni association.
+I developed the project end-to-end, working across the application and database components.
 
-The goal is to make information about the association accessible through a structured and user-friendly website.
-
-## ✨ Features
+## Features
 
 - Dedicated alumni association website
-- Structured navigation and content presentation
-- Responsive web interface
-- [Add other implemented features]
+- Structured and user-friendly interface
+- Dynamic application functionality
+- MongoDB database integration
+- Responsive web experience
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-- React
-- JavaScript
-- Vite
-- CSS
-- [Add backend/database technologies, if applicable]
+- **Frontend:** React, JavaScript, CSS
+- **Build Tool:** Vite
+- **Database:** MongoDB
+- **Deployment:** Vercel
 
-## ⚙️ Getting Started
+## Getting Started
 
 Clone the repository:
 
 ```bash
 git clone https://github.com/adrijachakra03-spec/kkjiaa-alumni-website.git
-```
-
-Navigate to the project:
-
-```bash
-cd kkjiaa-alumni-website
 ```
 
 Install dependencies:
@@ -48,18 +40,14 @@ Install dependencies:
 npm install
 ```
 
-Start the development server:
+Run the development server:
 
 ```bash
 npm run dev
 ```
 
-## 🚀 Deployment
+## Developer
 
-The project is deployed using Vercel.
-
-## 👩‍💻 Developer
-
-Adrija Chakraborty
+**Adrija Chakraborty**
 
 [GitHub](https://github.com/adrijachakra03-spec) | [LinkedIn](https://www.linkedin.com/in/adrija-chakraborty-9b734b363/)
